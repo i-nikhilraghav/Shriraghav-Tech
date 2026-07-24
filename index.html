@@ -1,582 +1,386 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shriraghav Tech - Expert Hardware & Software Support</title>
 
-    <!-- 
-    Accessible inline SVG logo symbol. 
-    Use in the page with: <svg><use href="#shriraghav-logo-symbol"></use></svg>
-    
-    FIX: Increased font size for company name (24 -> 28) and tagline (14 -> 16) and adjusted y-coordinates.
-    -->
-    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-      <symbol id="shriraghav-logo-symbol" viewBox="0 0 320 72" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="logoTitle logoDesc">
-        <title id="logoTitle">Shriraghav Tech logo</title>
-        <desc id="logoDesc">Stylized SR monogram in a blue rounded square to the left with the text Shriraghav Tech and the tagline Expert hardware and software support to the right; professional and trustworthy tone</desc>
-
-        <!-- Red rounded square background with white monogram. This gets overridden by CSS variables. -->
-        <rect x="8" y="6" width="60" height="60" rx="12" fill="#B91C1C"></rect>
-        <text x="38" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff" dominant-baseline="middle">SR</text>
-
-        <!-- Company name (Increased Font Size and adjusted Y) -->
-        <text x="86" y="26" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="28" fill="#0f172a">Shriraghav Tech</text>
-
-        <!-- Tagline (Increased Font Size and adjusted Y) -->
-        <text x="86" y="50" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="16" fill="#D4AF37">Expert Hardware &amp; Software Support</text>
-      </symbol>
-    </svg>
-    
-    <!-- Custom Tailwind Configuration (must be declared before loading the CDN) -->
-    <script>
-        tailwind = window.tailwind || {};
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    // Colors are defined in the <style> block below to allow for CSS variables
-                }
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>ShriraghavTech - Professional Repair Services</title>
+<!-- Google Fonts: Hanken Grotesk and JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9fa",
+                    "surface-tint": "#575e70",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface-dim": "#d9dadb",
+                    "on-primary-fixed": "#141b2b",
+                    "inverse-primary": "#c0c6db",
+                    "on-surface-variant": "#45464c",
+                    "on-tertiary-fixed-variant": "#93000b",
+                    "tertiary": "#000000",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1d",
+                    "secondary": "#735c00",
+                    "surface-bright": "#f8f9fa",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#dce2f7",
+                    "on-tertiary-fixed": "#410002",
+                    "secondary-container": "#fed65b",
+                    "outline": "#76777d",
+                    "surface-silver": "#E5E7EB",
+                    "tertiary-fixed": "#ffdad6",
+                    "on-tertiary-container": "#ef453c",
+                    "on-background": "#191c1d",
+                    "on-secondary-fixed": "#241a00",
+                    "primary-container": "#141b2b",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary": "#ffffff",
+                    "primary-fixed-dim": "#c0c6db",
+                    "on-secondary-container": "#745c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#410002",
+                    "surface-container": "#edeeef",
+                    "surface-container-low": "#f3f4f5",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e1e3e4",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed-dim": "#ffb4ab",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#574500",
+                    "inverse-surface": "#2e3132",
+                    "status-repairing": "#F97316",
+                    "error-container": "#ffdad6",
+                    "primary": "#000000",
+                    "surface-container-high": "#e7e8e9",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#7d8497",
+                    "on-primary-fixed-variant": "#404758"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "stack-md": "16px",
+                    "margin-tablet": "24px",
+                    "stack-sm": "8px",
+                    "gutter": "12px",
+                    "base": "4px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "label-md": ["JetBrains Mono"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-sm": ["Hanken Grotesk"],
+                    "headline-sm": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}]
             }
-        };
+          },
+        },
+      }
     </script>
-
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome Icons CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <style>
-        /* Small style enhancement for smooth scrolling */
-        html {
-            scroll-behavior: smooth;
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+            font-family: 'Hanken Grotesk', sans-serif;
         }
-
-        /* --- Theme: Black (secondary), Red (primary) and Gold (accent) overrides --- */
-        :root{
-          --theme-red: #B91C1C;
-          --theme-red-dark: #7F1D1D;
-          --theme-gold: #D4AF37;
-          --theme-black: #000000;
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
-
-        /* Primary utilities */
-        .bg-primary-600{ background-color: var(--theme-red) !important; }
-        .bg-primary-700{ background-color: var(--theme-red-dark) !important; }
-        .text-primary-600{ color: var(--theme-red) !important; }
-        .text-primary-700{ color: var(--theme-red-dark) !important; }
-        .focus\:ring-primary-600:focus{ box-shadow: 0 0 0 4px rgba(185,28,28,0.20) !important; }
-
-        /* Secondary / Footer */
-        .bg-secondary{ background-color: var(--theme-black) !important; }
-
-        /* Gold accents (These already exist) */
-        .text-gray-300{ color: var(--theme-gold) !important; }
-        .text-gray-400{ color: rgba(212,175,55,0.9) !important; }
-        .text-blue-100{ color: var(--theme-gold) !important; } /* Hero subtitle */
-
-        /* Forms / borders */
-        .border-gray-300{ border-color: rgba(212,175,55,0.18) !important; }
-
-        /* CTA adjustments */
-        .bg-white.text-primary-600{ background-color: #fff !important; color: var(--theme-red) !important; }
-        .bg-primary-600.text-white{ background-color: var(--theme-red) !important; color: #fff !important; }
-
-        /* Hover states */
-        .hover\:text-primary-600:hover{ color: var(--theme-red) !important; }
-        .hover\:bg-primary-700:hover{ background-color: var(--theme-red-dark) !important; }
-
-        /* SVG Logo Tweaks */
-        footer #shriraghav-logo-symbol rect{ fill: var(--theme-black) !important; }
-        footer #shriraghav-logo-symbol text[fill="#0f172a"], 
-        footer #shriraghav-logo-symbol text[fill="#D4AF37"]{ 
-             fill: var(--theme-gold) !important; 
-        }
-
-        /* NEW: Global Text Color Change to GOLD in Light Mode (Night Mode OFF) */
-        html:not(.dark) .text-gray-800,
-        html:not(.dark) .text-black,
-        html:not(.dark) .text-gray-700,
-        html:not(.dark) .text-gray-600 {
-            /* Applies gold color to all standard dark text classes in Light Mode */
-            color: var(--theme-gold) !important; 
-        }
-
-        /* Override: Ensure Logo Company Name is readable in Light Mode (Header) on white background */
-        nav:not(.dark) #shriraghav-logo-symbol text[fill="#0f172a"] {
-            fill: var(--theme-red-dark) !important; /* Use dark red for strong contrast on white background */
-        }
-
-
-        /* --- Simple dark-mode overrides (scoped to .dark on <html>) --- */
-        html.dark { background-color: #081024; color: #e6eef8; }
-
-        /* Common element overrides used by the page in dark mode */
-        .dark .bg-white { background-color: #0f1724 !important; }
-        .dark .bg-gray-50 { background-color: #071227 !important; }
-        .dark .text-gray-600 { color: #cbd5e1 !important; }
-        .dark .text-gray-700 { color: #94a3b8 !important; }
-        .dark .text-gray-800 { color: #e6eef8 !important; } /* Main body text */
-        .dark .text-gray-400 { color: #94a3b8 !important; }
-        .dark .text-gray-300 { color: #a3aed6 !important; }
-        .dark .text-black { color: #e6eef8 !important; }
-        .dark .bg-secondary { background-color: #071227 !important; } /* Footer bg in dark mode */
-
-        /* Fix for logo text in dark mode (header) - ensures the company name is light */
-        .dark nav #shriraghav-logo-symbol text[fill="#0f172a"] {
-            fill: #e6eef8 !important;
-        }
-
-        /* Toggle styling */
-        #theme-toggle { border: 1px solid rgba(15,23,42,0.06); }
-        .dark #theme-toggle { background: transparent; border-color: rgba(255,255,255,0.08); color: #e6eef8; }
-
-        /* Custom utility for the hero section background image */
-        .hero-bg {
-            background-image: url('https://placehold.co/1920x800/1e293b/d1d5db/png?text=Modern+Tech+Background');
-            background-size: cover;
-            background-position: center;
-        }
-        .dark .hero-bg {
-            background-image: url('https://placehold.co/1920x800/0f172a/94a3b8/png?text=Modern+Tech+Background+Dark');
-        }
-
-        /* Input field focus glow */
-        .input-focus-glow:focus {
-            border-color: var(--theme-red);
-            box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.4);
-            outline: none;
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
     </style>
 </head>
-<body class="font-sans text-gray-800 antialiased">
+<body class="bg-surface text-on-surface selection:bg-secondary-container/30 min-h-screen">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm transition-all duration-200 px-4 sm:px-8 h-16 flex items-center justify-between">
+<div class="max-w-7xl mx-auto w-full flex items-center justify-between">
+<a href="index.html" class="flex items-center gap-2">
+<img alt="ShriraghavTech Logo" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLu35txVHP88acpDGOwHvGak3679Td5IUVIKCEgUyQXubQLxUXBcUkoFFPiXG2i1XbbSoP_wXbI3ynK1Hr-DA9GXa-VNt4EIZpDnBbk8OvcUTY0rvdUcWqJ1UJxfc2YkCe5aNXzOnXCujL00HePD9LjZMjmG-nTiziPmUkHGn75-OcsQqQ_dXZgMMWrw1x9oTaMLocF-_bS7_Pi4-OKaJOgHLz_4Au0C1AXlqjGq7eSpYrv75_VfmVnTJUIL"/>
+<span class="text-headline-sm font-headline-sm font-bold text-primary">Shri Raghav Tech</span>
+</a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold font-label-md transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors" href="reviews.html">Reviews</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-3">
+<a href="tel:+918512832150" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-label-md font-bold transition-transform active:scale-95">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>Call Us</span>
+</a>
+</div>
+</div>
+</nav>
 
-    <!-- Header & Navigation Bar -->
-    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo/Company Name -->
-            <a href="#">
-                <!-- Use the new, complete logo symbol. Height is 10 (40px) -->
-                <svg class="w-auto h-10" preserveAspectRatio="xMinYMid meet"><use href="#shriraghav-logo-symbol"></use></svg>
-            </a>
-            
-            <!-- Desktop Navigation Links -->
-            <div class="hidden md:flex space-x-8 items-center">
-                <a href="#services" class="text-black hover:text-primary-600 transition duration-300">Services</a>
-                <a href="#about" class="text-black hover:text-primary-600 transition duration-300">About Us</a>
-                <a href="https://iamnikhilraghav.blogspot.com/2025/11/blog-post.html" target="_blank" rel="noopener noreferrer" class="text-black hover:text-primary-600 transition duration-300">Blog</a>
-                <a href="#contact" class="text-black hover:text-primary-600 transition duration-300">Contact</a>
-                <div class="flex items-center space-x-4">
-                    <a href="#contact" class="bg-primary-600 text-white px-4 py-2 rounded-full hover:bg-primary-700 transition duration-300 font-medium shadow-lg">
-                        Get Support
-                    </a>
-
-                    <!-- Day / Night Toggle -->
-                    <button id="theme-toggle" aria-label="Toggle color mode" class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-800 hover:bg-gray-200 transition shadow-sm">
-                        <i id="theme-icon" class="fas fa-moon"></i>
-                    </button>
-                </div>
-            </div>
-            
-            <!-- Mobile Menu Button -->
-            <button id="menu-btn" class="md:hidden text-2xl text-black">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-        
-        <!-- Mobile Menu (Hidden by default) -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
-            <a href="#services" class="block px-6 py-3 text-gray-700 hover:bg-gray-100 mobile-nav-item">Services</a>
-            <a href="#about" class="block px-6 py-3 text-gray-700 hover:bg-gray-100 mobile-nav-item">About Us</a>
-            <a href="https://iamnikhilraghav.blogspot.com/2025/11/blog-post.html" target="_blank" rel="noopener noreferrer" class="block px-6 py-3 text-gray-700 hover:bg-gray-100 mobile-nav-item">Blog</a>
-            <a href="#contact" class="block px-6 py-3 text-gray-700 hover:bg-gray-100 mobile-nav-item">Contact</a>
-            <a href="#contact" class="block px-6 py-4 text-center bg-primary-600 text-white font-medium hover:bg-primary-700 shadow-md">
-                Get Support
-            </a>
-        </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="mt-16">
-        
-        <!-- Hero Section -->
-        <section class="hero-bg py-24 md:py-36 relative overflow-hidden" id="home">
-            <div class="absolute inset-0 bg-secondary bg-opacity-80 dark:bg-opacity-90"></div>
-            <div class="container mx-auto px-6 relative z-10 text-center">
-                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white mb-4 leading-tight">
-                    Reliable Tech Solutions for Every Challenge
-                </h1>
-                <p class="text-xl sm:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto font-medium">
-                    From complex hardware repairs to cutting-edge software deployment, Shriraghav Tech delivers expertise you can trust.
+<main class="pt-20 pb-28 md:pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
+<!-- Hero Section -->
+<section class="relative pt-6 pb-8 md:pt-12 md:pb-16 overflow-hidden rounded-3xl bg-gradient-to-br from-surface-container-low to-white p-6 sm:p-10 border border-surface-silver/60 shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center px-3 py-1 bg-secondary-container/20 border border-secondary/10 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-secondary mr-2" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Trusted by 1000+ Customers</span>
+</div>
+<h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary tracking-tight leading-tight">
+                    Empower Your Gadgets.<br/>
+<span class="text-secondary">Fix Your Laptop Today.</span>
+</h1>
+<p class="text-base sm:text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    Delhi's premier technology hardware repair center. Fast turnarounds, transparent pricing, and built on trust. Micro-soldering, motherboard fixes & critical data recovery.
                 </p>
-                <div class="flex justify-center space-x-4">
-                    <a href="#contact" class="bg-primary-600 text-white text-lg px-8 py-3 rounded-full hover:bg-primary-700 transition duration-300 font-semibold shadow-xl transform hover:scale-105">
-                        Start Your Free Consultation
-                    </a>
-                    <a href="#services" class="bg-white text-primary-600 text-lg px-8 py-3 rounded-full hover:bg-gray-100 transition duration-300 font-semibold shadow-xl transform hover:scale-105">
-                        View Our Services
-                    </a>
-                </div>
-            </div>
-        </section>
+<div class="flex flex-col sm:flex-row gap-4 pt-2">
+<a href="contact.html" class="w-full sm:w-auto h-14 px-8 bg-primary text-on-primary font-headline-sm text-headline-sm rounded-xl flex items-center justify-center gap-2 shadow-lg active:scale-[0.98] transition-transform">
+<span>Get Free Diagnosis</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a href="services.html" class="w-full sm:w-auto h-14 px-8 border border-surface-silver text-primary font-headline-sm text-headline-sm rounded-xl flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
+<span>Explore Services</span>
+</a>
+</div>
+</div>
 
-        <!-- Services Section -->
-        <section class="py-16 md:py-24 bg-gray-50 dark:bg-gray-900" id="services">
-            <div class="container mx-auto px-6">
-                <h2 class="text-4xl font-bold text-center mb-4 text-black">Our Core Expertise</h2>
-                <p class="text-center text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
-                    We cover the full spectrum of technical support, ensuring your systems are running optimally, securely, and efficiently.
+<div class="lg:col-span-5 relative hidden lg:flex justify-center items-center">
+<div class="w-72 h-72 rounded-3xl bg-primary-container p-6 shadow-2xl text-white relative transform rotate-3 hover:rotate-0 transition-transform duration-300">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">handyman</span>
+</div>
+<h3 class="text-2xl font-bold mb-2">Express Repair Lab</h3>
+<p class="text-sm opacity-80 mb-6">Same-day diagnostics & genuine OEM component replacement in Palam, New Delhi.</p>
+<div class="flex items-center gap-2 text-secondary-fixed-dim text-xs font-bold uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+<span>Lab Active Now</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Signature Services Grid -->
+<section class="space-y-6">
+<div class="flex items-end justify-between">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-1">What We Do</span>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-primary">Signature Services</h2>
+</div>
+<a href="services.html" class="text-label-md font-label-md text-secondary hover:underline font-bold">View All Services →</a>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Hardware Repair -->
+<div class="group bg-white p-6 rounded-2xl shadow-sm border border-surface-silver/60 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">memory</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-2">Advanced Hardware Repair</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                        Motherboard level chip repairs, screen replacements, keyboard/trackpad fixes, and structural restorations.
+                    </p>
+</div>
+<a href="services.html" class="mt-6 text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+
+<!-- Software Troubleshooting -->
+<div class="group bg-white p-6 rounded-2xl shadow-sm border border-surface-silver/60 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">terminal</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-2">Software Troubleshooting</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                        OS repair, blue screen fixes, virus termination, and system optimization for peak performance.
+                    </p>
+</div>
+<a href="services.html" class="mt-6 text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+
+<!-- Data Recovery -->
+<div class="group bg-white p-6 rounded-2xl shadow-sm border border-surface-silver/60 hover:shadow-md transition-all flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+<div>
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">settings_backup_restore</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-2">Critical Data Recovery</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                        Reliable retrieval of vital documents from dead hard drives, SSDs, and formatting accidents.
+                    </p>
+</div>
+<a href="services.html" class="mt-6 text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Testimonials / Social Proof -->
+<section class="bg-primary-container rounded-3xl py-10 px-6 sm:px-10 overflow-hidden relative text-white">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-fixed/5 rounded-full blur-3xl"></div>
+<div class="relative z-10 space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-md text-label-md text-on-primary-container uppercase tracking-widest block mb-1">Reviews</span>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-white">What Our Clients Say</h2>
+</div>
+<a href="reviews.html" class="text-label-md font-label-md text-secondary-fixed-dim hover:underline font-bold">See All Reviews →</a>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Testimonial 1 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/15 p-6 rounded-2xl space-y-4">
+<div class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm sm:text-base text-on-primary-container italic leading-relaxed">
+                    "My Macbook was completely dead and apple quoted me an insane amount. Shriraghav Tech fixed the motherboard in just 1 day!"
                 </p>
+<div class="flex items-center gap-3 pt-2 border-t border-white/10">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center font-bold text-primary">R</div>
+<div>
+<h4 class="font-bold text-sm text-white">Rahul Sharma</h4>
+<span class="text-xs text-on-primary-container">Business Analyst, Delhi</span>
+</div>
+</div>
+</div>
 
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    
-                    <!-- Service Card 1: Hardware Repair -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-microchip"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">Advanced Hardware Repair</h3>
-                        <p class="text-gray-700">
-                            Component-level diagnostics and repair for PCs, laptops, servers, and specialized equipment. We fix what others replace, saving you time and money.
-                        </p>
-                    </div>
-
-                    <!-- Service Card 2: Software Development & Support -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-code"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">Software & System Optimization</h3>
-                        <p class="text-gray-700">
-                            Operating system reinstallation, performance tuning, data migration, and custom scripting for efficient workflow automation.
-                        </p>
-                    </div>
-
-                    <!-- Service Card 3: Network & Security -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-shield-alt"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">Cybersecurity & Networking</h3>
-                        <p class="text-gray-700">
-                            Secure network setup, firewall configuration, virus removal, and comprehensive protection against modern cyber threats.
-                        </p>
-                    </div>
-
-                    <!-- Service Card 4: Data Recovery -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-database"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">Critical Data Recovery</h3>
-                        <p class="text-gray-700">
-                            Specialized recovery services for accidental deletion, corrupted drives, or system failures to retrieve your valuable business and personal data.
-                        </p>
-                    </div>
-
-                    <!-- Service Card 5: Remote Support -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-headset"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">24/7 Remote Assistance</h3>
-                        <p class="text-gray-700">
-                            Immediate troubleshooting and support via secure remote connection, solving most software issues without needing an on-site visit.
-                        </p>
-                    </div>
-
-                    <!-- Service Card 6: IT Consulting -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-2xl hover:shadow-primary-600/30 transition duration-500 border border-gray-100 dark:border-gray-700">
-                        <div class="text-4xl text-primary-600 mb-4"><i class="fas fa-lightbulb"></i></div>
-                        <h3 class="text-2xl font-semibold mb-3 text-black">Strategic IT Consulting</h3>
-                        <p class="text-gray-700">
-                            Guidance on IT infrastructure planning, hardware procurement, and cloud migration strategies to future-proof your business.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- About Us Section -->
-        <section class="py-16 md:py-24" id="about">
-            <div class="container mx-auto px-6">
-                <div class="lg:flex lg:space-x-12 items-center">
-                    
-                    <!-- Text Content -->
-                    <div class="lg:w-1/2 mb-10 lg:mb-0">
-                        <h2 class="text-4xl font-bold mb-4 text-black">Driven by Expertise, Focused on You</h2>
-                        <p class="text-xl text-gray-700 mb-6">
-                            Shriraghav Tech was founded on the principle that superior technical support should be accessible, transparent, and driven by deep expertise. We are not just repair people; we are problem-solvers who invest time in understanding your unique needs.
-                        </p>
-                        <p class="text-gray-600 mb-8">
-                            Our team holds industry certifications and has decades of combined experience across corporate IT, consumer electronics, and specialized hardware. We handle every device and system with the utmost care, ensuring longevity and peak performance. When you choose us, you choose a long-term technology partner.
-                        </p>
-                        <div class="flex space-x-4">
-                            <a href="#contact" class="bg-primary-600 text-white px-6 py-3 rounded-full hover:bg-primary-700 transition duration-300 font-medium">
-                                Meet Our Team
-                            </a>
-                            <a href="#services" class="border border-primary-600 text-primary-600 px-6 py-3 rounded-full hover:bg-primary-600 hover:text-white transition duration-300 font-medium">
-                                See Our Commitment
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Image/Visual -->
-                    <div class="lg:w-1/2">
-                        <img src="https://placehold.co/600x400/B91C1C/ffffff?text=Professional+IT+Team" 
-                             alt="A group of smiling, professional IT technicians working in an office setting." 
-                             class="rounded-xl shadow-2xl w-full h-auto object-cover transform rotate-1 transition duration-500 hover:rotate-0">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Why Trust Shriraghav Tech Section (New Details Added) -->
-        <section class="py-16 md:py-24 bg-secondary dark:bg-black" id="trust">
-            <div class="container mx-auto px-6">
-                <h2 class="text-4xl font-bold text-center mb-4 text-white">Why Trust Shriraghav Tech?</h2>
-                <p class="text-center text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
-                    We deliver peace of mind through a commitment to quality, speed, and fairness.
+<!-- Testimonial 2 -->
+<div class="bg-white/10 backdrop-blur-md border border-white/15 p-6 rounded-2xl space-y-4">
+<div class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm sm:text-base text-on-primary-container italic leading-relaxed">
+                    "Excellent and prompt service. They managed to recover 10 years of family photos from a corrupted hard drive."
                 </p>
+<div class="flex items-center gap-3 pt-2 border-t border-white/10">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center font-bold text-primary">P</div>
+<div>
+<h4 class="font-bold text-sm text-white">Priya Mishra</h4>
+<span class="text-xs text-on-primary-container">Photographer, Dwarka</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-                <div class="grid md:grid-cols-3 gap-8 text-center">
-                    
-                    <!-- Feature 1: Transparent Pricing -->
-                    <div class="p-6 rounded-xl border border-gray-700 bg-black/50 transition duration-300 hover:bg-black/70">
-                        <div class="text-5xl text-primary-600 mb-4"><i class="fas fa-tags"></i></div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">Transparent Pricing</h3>
-                        <p class="text-gray-400">
-                            No hidden fees, no surprises. We provide upfront quotes and clear breakdowns before any work begins.
-                        </p>
-                    </div>
+<!-- Quick Status / Location -->
+<section>
+<div class="bg-surface-container-low p-6 sm:p-8 rounded-2xl border border-outline-variant/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-primary">Our Repair Center</h4>
+<p class="text-sm text-on-surface-variant">Palam, New Delhi, India 110045</p>
+</div>
+</div>
+<a href="contact.html" class="w-full sm:w-auto px-6 py-3 bg-primary text-on-primary rounded-xl font-bold text-sm text-center transition-transform active:scale-95">
+            Book Visit / Contact
+</a>
+</div>
+</section>
 
-                    <!-- Feature 2: Certified Experts -->
-                    <div class="p-6 rounded-xl border border-gray-700 bg-black/50 transition duration-300 hover:bg-black/70">
-                        <div class="text-5xl text-primary-600 mb-4"><i class="fas fa-medal"></i></div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">Certified Professionals</h3>
-                        <p class="text-gray-400">
-                            Our team holds recognized industry certifications ensuring the highest standard of technical competence.
-                        </p>
-                    </div>
+<!-- Footer Section -->
+<footer class="pt-8 border-t border-surface-silver text-xs text-on-surface-variant flex flex-col sm:flex-row items-center justify-between gap-4">
+<div>
+<p class="font-bold text-primary">ShriraghavTech Repair Center</p>
+<p>&copy; 2026 All Rights Reserved. Palam, New Delhi</p>
+</div>
+<div class="flex flex-wrap gap-4 font-bold text-primary">
+<a href="index.html" class="hover:underline">Home</a>
+<a href="services.html" class="hover:underline">Services</a>
+<a href="reviews.html" class="hover:underline">Reviews</a>
+<a href="contact.html" class="hover:underline">Contact</a>
+<a href="privacy-policy.html" class="hover:underline text-secondary">Privacy Policy</a>
+<a href="readme.html" class="hover:underline text-secondary">README</a>
+</div>
+</footer>
+</main>
 
-                    <!-- Feature 3: Fast Turnaround -->
-                    <div class="p-6 rounded-xl border border-gray-700 bg-black/50 transition duration-300 hover:bg-black/70">
-                        <div class="text-5xl text-primary-600 mb-4"><i class="fas fa-tachometer-alt"></i></div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">Rapid Turnaround</h3>
-                        <p class="text-gray-400">
-                            We prioritize efficient service, minimizing downtime so you can get back to work or play faster.
-                        </p>
-                    </div>
+<!-- FAB for Quick Call (Mobile + Desktop Responsive) -->
+<a class="fixed bottom-24 md:bottom-8 right-4 md:right-8 w-14 h-14 bg-secondary-container text-primary rounded-full shadow-xl flex items-center justify-center z-40 transition-transform duration-150 active:scale-90 hover:scale-110" href="tel:+918512832150" aria-label="Call Shri Raghav Tech">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</a>
 
-                </div>
-            </div>
-        </section>
+<!-- Mobile BottomNavBar (Hidden on Desktop) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface border-t border-outline-variant shadow-[0_-4px_12px_rgba(0,0,0,0.05)] flex justify-around items-center h-20 px-2 pb-safe md:hidden">
+<a class="flex flex-col items-center justify-center text-primary bg-secondary-container/20 rounded-full px-4 py-1 transition-transform duration-150 active:scale-90" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-150 active:scale-90" href="services.html">
+<span class="material-symbols-outlined">settings_suggest</span>
+<span class="font-label-sm text-label-sm mt-0.5">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-150 active:scale-90" href="reviews.html">
+<span class="material-symbols-outlined">star</span>
+<span class="font-label-sm text-label-sm mt-0.5">Reviews</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-150 active:scale-90" href="contact.html">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-sm text-label-sm mt-0.5">Contact</span>
+</a>
+</nav>
 
-        <!-- Call to Action / Trust Banner -->
-        <section class="py-16 bg-primary-600 dark:bg-primary-700">
-            <div class="container mx-auto px-6 text-center">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-2">Ready to End Your Tech Troubles?</h2>
-                <p class="text-xl text-gray-100 mb-8">
-                    Join hundreds of satisfied clients who trust Shriraghav Tech for speed and reliability.
-                </p>
-                <a href="#contact" class="bg-white text-primary-600 text-lg px-8 py-3 rounded-full hover:bg-gray-200 transition duration-300 font-semibold shadow-xl transform hover:scale-105">
-                    Schedule Your Repair Now
-                </a>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="py-16 md:py-24 bg-gray-50 dark:bg-gray-900" id="contact">
-            <div class="container mx-auto px-6">
-                <h2 class="text-4xl font-bold text-center mb-4 text-black">Get in Touch</h2>
-                <p class="text-center text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
-                    Fill out the form below or call us directly. We aim to respond to all inquiries within 1 business hour.
-                </p>
-
-                <div class="max-w-4xl mx-auto bg-white dark:bg-gray-800 p-8 sm:p-12 rounded-xl shadow-2xl border border-gray-100 dark:border-gray-700">
-                    <form action="#" method="POST" class="grid grid-cols-1 gap-6 sm:grid-cols-2">
-                        
-                        <!-- Name Field -->
-                        <div>
-                            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Full Name</label>
-                            <input type="text" id="name" name="name" required
-                                   class="input-focus-glow w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm dark:bg-gray-700 dark:border-gray-600 dark:text-white transition duration-200"
-                                   placeholder="John Doe">
-                        </div>
-
-                        <!-- Email Field -->
-                        <div>
-                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Email Address</label>
-                            <input type="email" id="email" name="email" required
-                                   class="input-focus-glow w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm dark:bg-gray-700 dark:border-gray-600 dark:text-white transition duration-200"
-                                   placeholder="you@example.com">
-                        </div>
-
-                        <!-- Phone Field -->
-                        <div>
-                            <label for="phone" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Phone Number (Optional)</label>
-                            <input type="tel" id="phone" name="phone"
-                                   class="input-focus-glow w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm dark:bg-gray-700 dark:border-gray-600 dark:text-white transition duration-200"
-                                   placeholder="(555) 123-4567">
-                        </div>
-
-                        <!-- Service Type Field -->
-                        <div>
-                            <label for="service" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Service Type</label>
-                            <select id="service" name="service" required
-                                    class="input-focus-glow w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm dark:bg-gray-700 dark:border-gray-600 dark:text-white transition duration-200">
-                                <option value="" disabled selected>Select a Service</option>
-                                <option value="hardware">Hardware Repair</option>
-                                <option value="software">Software Optimization</option>
-                                <option value="security">Network & Security</option>
-                                <option value="data">Data Recovery</option>
-                                <option value="consulting">IT Consulting</option>
-                                <option value="other">Other Inquiry</option>
-                            </select>
-                        </div>
-
-                        <!-- Message Field (Full width) -->
-                        <div class="sm:col-span-2">
-                            <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Describe Your Issue</label>
-                            <textarea id="message" name="message" rows="4" required
-                                      class="input-focus-glow w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm dark:bg-gray-700 dark:border-gray-600 dark:text-white transition duration-200"
-                                      placeholder="My laptop won't turn on..."
-                                      maxlength="500"></textarea>
-                            <p class="text-xs text-gray-500 mt-1">Maximum 500 characters.</p>
-                        </div>
-
-                        <!-- Submit Button (Full width) -->
-                        <div class="sm:col-span-2 pt-4">
-                            <button type="submit" 
-                                    class="w-full bg-primary-600 text-white text-lg px-6 py-3 rounded-full hover:bg-primary-700 transition duration-300 font-semibold shadow-xl transform hover:scale-[1.01]">
-                                Send Message
-                            </button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </section>
-        
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-secondary dark:bg-secondary text-gray-400 py-12 border-t border-gray-700 dark:border-gray-800">
-        <div class="container mx-auto px-6">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                
-                <!-- Logo & Socials -->
-                <div>
-                    <a href="#">
-                        <!-- This uses the same symbol, but CSS overrides change it to black/gold -->
-                        <svg class="w-auto h-12 mb-4" preserveAspectRatio="xMinYMid meet"><use href="#shriraghav-logo-symbol"></use></svg>
-                    </a>
-                    <p class="text-sm">Expert hardware and software support.</p>
-                    <div class="flex space-x-4 mt-4">
-                        <a href="https://twitter.com/iamnikhilraghav" class="text-gray-400 hover:text-primary-600 transition duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"></i></a>
-                        <a href="https://linkedin.com/in/iamnikhilraghav" class="text-gray-400 hover:text-primary-600 transition duration-300" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-xl"></i></a>
-                        <a href="mailto:nikhilraghav.dev@gmail.com" class="text-gray-400 hover:text-primary-600 transition duration-300" aria-label="Email"><i class="fas fa-envelope text-xl"></i></a>
-                    </div>
-                </div>
-                
-                <!-- Quick Links -->
-                <div>
-                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
-                    <ul class="space-y-3">
-                        <li><a href="#home" class="hover:text-primary-600 transition duration-300">Home</a></li>
-                        <li><a href="#services" class="hover:text-primary-600 transition duration-300">Services</a></li>
-                        <li><a href="#about" class="hover:text-primary-600 transition duration-300">About Us</a></li>
-                        <li><a href="https://iamnikhilraghav.blogspot.com/2025/11/blog-post.html" target="_blank" rel="noopener noreferrer" class="hover:text-primary-600 transition duration-300">Blog</a></li>
-                    </ul>
-                </div>
-
-                <!-- Legal -->
-                <div>
-                    <h4 class="text-lg font-semibold text-white mb-4">Legal</h4>
-                    <ul class="space-y-3">
-                        <li><a href="#" class="hover:text-primary-600 transition duration-300">Privacy Policy</a></li>
-                        <li><a href="#" class="hover:text-primary-600 transition duration-300">Terms of Service</a></li>
-                        <li><a href="#" class="hover:text-primary-600 transition duration-300">Sitemap</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Info -->
-                <div>
-                    <h4 class="text-lg font-semibold text-white mb-4">Contact</h4>
-                    <p class="mb-2"><strong>Email:</strong> <a href="mailto:nikhilraghav.dev@gmail.com" class="hover:text-primary-600">iamnikhilraghav@gmail.com</a></p>
-                    <p class="mb-2"><strong>Phone:</strong> <a href="tel:+919782559098" class="hover:text-primary-600">+91 85128 32150</a></p>
-                    <p><strong>Office:</strong> Palam, Delhi, India</p>
-                </div>
-            </div>
-
-            <!-- Copyright -->
-            <div class="text-center mt-12 pt-8 border-t border-gray-700 dark:border-gray-800 text-sm">
-                &copy; <span id="current-year"></span> Shriraghav Tech. All rights reserved.
-                <p class="mt-1">Designed with <span class="text-primary-600">&hearts;</span> by <a href="https://i-nikhilraghav.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-primary-600 transition duration-300">Nikhil Raghav</a>.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // --- Dark Mode / Theme Toggle Logic ---
-        const themeToggle = document.getElementById('theme-toggle');
-        const themeIcon = document.getElementById('theme-icon');
-        const html = document.documentElement;
-
-        // Function to set the theme based on local storage or system preference
-        function setInitialTheme() {
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            const currentTheme = localStorage.getItem('theme');
-
-            if (currentTheme === 'dark' || (!currentTheme && prefersDark)) {
-                html.classList.add('dark');
-                themeIcon.classList.remove('fa-moon');
-                themeIcon.classList.add('fa-sun');
+<script>
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
             } else {
-                html.classList.remove('dark');
-                themeIcon.classList.remove('fa-sun');
-                themeIcon.classList.add('fa-moon');
-            }
-        }
-
-        // Handle the theme toggle click
-        themeToggle.addEventListener('click', () => {
-            if (html.classList.contains('dark')) {
-                html.classList.remove('dark');
-                localStorage.setItem('theme', 'light');
-                themeIcon.classList.remove('fa-sun');
-                themeIcon.classList.add('fa-moon');
-            } else {
-                html.classList.add('dark');
-                localStorage.setItem('theme', 'dark');
-                themeIcon.classList.remove('fa-moon');
-                themeIcon.classList.add('fa-sun');
+                nav.classList.remove('shadow-md');
             }
         });
-
-        // Initialize theme on load
-        document.addEventListener('DOMContentLoaded', setInitialTheme);
-        
-        // --- Mobile Menu Toggle Logic ---
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
-
-        menuBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.contains('hidden');
-            // Toggle the visibility
-            if (isHidden) {
-                mobileMenu.classList.remove('hidden');
-                menuBtn.querySelector('i').classList.replace('fa-bars', 'fa-times');
-            } else {
-                mobileMenu.classList.add('hidden');
-                menuBtn.querySelector('i').classList.replace('fa-times', 'fa-bars');
-            }
-        });
-
-        // Close mobile menu on nav link click
-        mobileNavItems.forEach(item => {
-            item.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                menuBtn.querySelector('i').classList.replace('fa-times', 'fa-bars');
-            });
-        });
-
-        // --- Current Year in Footer ---
-        document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
-</body>
-</html>
+</body></html>
